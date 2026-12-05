@@ -1,0 +1,35 @@
+PRODUCT INSIGHTS ANALYSIS SUMMARY
+====================================
+Products analyzed: 215
+Categories: 7
+Average price: 34.15
+Price standard deviation: 14.33
+Average rating: 2.93
+Rating standard deviation: 1.44
+Average estimated revenue proxy: 0.00
+Hot picks: 0
+
+Category summary:
+          category  total_products  average_price  median_rating  estimated_revenue
+           Fiction              65      36.066615            3.0                0.0
+    Food And Drink              30      31.414667            3.0                0.0
+Historical Fiction              26      33.644231            3.0                0.0
+           Mystery              32      31.719062            3.0                0.0
+           Romance              35      33.933714            3.0                0.0
+   Science Fiction              16      33.802500            2.0                0.0
+            Travel              11      39.794545            3.0                0.0
+
+Top products:
+                                                               product_name           category  price  rating  number_of_reviews
+                                             The Barefoot Contessa Cookbook     Food And Drink  59.92     5.0                  0
+                                                           Digital Fortress            Fiction  58.00     5.0                  0
+                                              Kitchens Of The Great Midwest            Fiction  57.20     5.0                  0
+                                    A Flight Of Arrows (The Pathfinders #2) Historical Fiction  55.53     5.0                  0
+                                   Finders Keepers (Bill Hodges Trilogy #2)            Fiction  53.53     5.0                  0
+                                                       The Husband'S Secret            Fiction  52.51     5.0                  0
+   The Bachelor Girl'S Guide To Murder (Herringford And Watts Mysteries #1)            Mystery  52.30     5.0                  0
+                                       The Regional Office Is Under Attack!            Fiction  51.36     5.0                  0
+Barefoot Contessa At Home: Everyday Recipes You'Ll Make Over And Over Again     Food And Drink  50.62     5.0                  0
+                                               We Love You, Charlie Freeman            Fiction  50.27     5.0                  0
+
+Rounded total listed prices: 7342.79
